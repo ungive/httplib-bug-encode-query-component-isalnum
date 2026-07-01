@@ -29,5 +29,14 @@ UTF-8 bytes of Ÿ:
 ## Output (Linux)
 
 ```
-TODO
+Locale: en_US.UTF-8
+
+0x41  isalnum=8  isalpha=1024  isdigit=0
+0x35  isalnum=8  isalpha=0  isdigit=1
+0xC5  isalnum=0  isalpha=0  isdigit=0
+0xB8  isalnum=0  isalpha=0  isdigit=0
+
+UTF-8 bytes of Ÿ:
+0xC5
+0xB8
 ```
